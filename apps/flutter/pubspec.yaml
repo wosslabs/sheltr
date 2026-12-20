@@ -45,7 +45,7 @@ dependencies:
   connectivity_plus: ^7.3.2
   workmanager: ^0.10.10
   flutter_edge_ai: 2.5.5
-  flutter_edge_ai_litertlm: 1.19.1
+  flutter_edge_ai_litertlm: 1.19.2
 
 dev_dependencies:
   flutter_test:
