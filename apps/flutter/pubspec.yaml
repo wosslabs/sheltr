@@ -41,7 +41,7 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
   flutter_tts: ^4.2.5
-  path_provider: ^2.1.6
+  path_provider: ^2.1.7
   connectivity_plus: ^7.3.2
   workmanager: ^0.10.10
   flutter_edge_ai: 2.5.5
